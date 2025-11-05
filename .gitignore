@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Data & Models
+# Ignore our 1GB+ dataset
+coco_data/
+# Ignore the final trained model file
+*.pth
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+*.ipynb_checkpoints
+
+# Jupyter Notebook (in case you add one later)
+*.ipynb
